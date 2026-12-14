@@ -294,7 +294,7 @@
         <asm.version>9.11.1</asm.version>
         <errorprone.version>2.53.0</errorprone.version>
         <mime4j.version>0.8.16</mime4j.version>
-        <surefire.version>3.6.1</surefire.version>
+        <surefire.version>3.7.0</surefire.version>
         <jaxws-rt.version>4.0.5</jaxws-rt.version>
         <checkerframework.version>4.5.0</checkerframework.version>
 
