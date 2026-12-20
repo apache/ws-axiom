@@ -55,6 +55,7 @@ public class ByteArrayOutputStreamWithReadFromSupport extends OutputStream imple
             }
             try {
                 write(b);
+                read++;
             } catch (IOException ex) {
                 throw new StreamCopyException(StreamCopyException.WRITE, ex);
             }
