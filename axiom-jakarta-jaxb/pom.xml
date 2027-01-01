@@ -102,17 +102,17 @@
                 <extensions>true</extensions>
             </plugin>
             <plugin>
-                <groupId>com.github.veithen.maven</groupId>
-                <artifactId>xjc-maven-plugin</artifactId>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>jaxb2-maven-plugin</artifactId>
                 <executions>
                     <execution>
                         <goals>
-                            <goal>generate-test-sources</goal>
+                            <goal>testXjc</goal>
                         </goals>
                         <configuration>
-                            <files>
-                                <file>src/test/schema/identity.xsd</file>
-                            </files>
+                            <testSources>
+                                <testSource>src/test/schema/identity.xsd</testSource>
+                            </testSources>
                         </configuration>
                     </execution>
                 </executions>
